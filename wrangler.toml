@@ -1,4 +1,7 @@
 name = "self-utils"
 account_id = "00f229b46701c72f64828d9a6eb69bbc"
-pages_project_name = "self-utils"
-pages_build_output_dir = "dist-demo"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist-demo"
+not_found_handling = "single-page-application"

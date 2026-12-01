@@ -1,2 +1,9 @@
+# wrangler.toml
 name = "self-utils"
-pages_build_output_dir = "dist-demo"
+account_id = "00f229b46701c72f64828d9a6eb69bbc"
+pages_project_name = "self-utils"
+
+# 部署目录，对应你打包输出 dist-demo
+[pages]
+directory = "dist-demo"
+branch = "main"

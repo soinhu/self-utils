@@ -1,0 +1,85 @@
+:root {
+  /* 基础颜色 */
+  --wy-color-primary: #165dff;
+  --wy-color-success: #10b981;
+  --wy-color-warning: #f59e0b;
+  --wy-color-danger: #ef4444;
+  --wy-color-info: #6b7280;
+  
+  /* 背景颜色 */
+  --wy-bg-color: #f5f5f5;
+  --wy-bg-color-light: #ffffff;
+  --wy-bg-color-dark: #f0f0f0;
+  
+  /* 文字颜色 */
+  --wy-text-color-primary: #1f2937;
+  --wy-text-color-secondary: #6b7280;
+  --wy-text-color-tertiary: #9ca3af;
+  --wy-text-color-light: #ffffff;
+  
+  /* 边框颜色 */
+  --wy-border-color: #e5e7eb;
+  --wy-border-color-light: #f3f4f6;
+  --wy-border-color-dark: #d1d5db;
+  
+  /* 阴影 */
+  --wy-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --wy-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --wy-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  
+  /* 过渡效果 */
+  --wy-transition-fast: all 0.2s ease;
+  --wy-transition-normal: all 0.3s ease;
+  --wy-transition-slow: all 0.5s ease;
+  
+  /* 圆角 */
+  --wy-border-radius-sm: 4px;
+  --wy-border-radius-md: 8px;
+  --wy-border-radius-lg: 12px;
+  --wy-border-radius-full: 9999px;
+  
+  /* 间距 */
+  --wy-space-xs: 4px;
+  --wy-space-sm: 8px;
+  --wy-space-md: 16px;
+  --wy-space-lg: 24px;
+  --wy-space-xl: 32px;
+  
+  /* 字体大小 */
+  --wy-font-size-xs: 12px;
+  --wy-font-size-sm: 14px;
+  --wy-font-size-md: 16px;
+  --wy-font-size-lg: 18px;
+  --wy-font-size-xl: 20px;
+  --wy-font-size-2xl: 24px;
+  
+  /* 字体粗细 */
+  --wy-font-weight-normal: 400;
+  --wy-font-weight-medium: 500;
+  --wy-font-weight-semibold: 600;
+  --wy-font-weight-bold: 700;
+  
+  /* 多段滑块组件变量 */
+  --wy-multi-segment-slider-handle-color: rgba(255, 255, 255, 0.8);
+  --wy-multi-segment-slider-handle-hover-color: rgba(255, 255, 255, 1);
+  --wy-multi-segment-slider-handle-bg: rgba(255, 255, 255, 0.2);
+  --wy-multi-segment-slider-handle-active-bg: rgba(255, 255, 255, 0.3);
+  
+  /* 拖拽把手尺寸 */
+  --wy-multi-segment-slider-handle-width: 4px;
+  --wy-multi-segment-slider-handle-hover-width: 6px;
+  --wy-multi-segment-slider-handle-height: 60%;
+  --wy-multi-segment-slider-handle-hover-height: 70%;
+  
+  /* 拖拽区域尺寸 */
+  --wy-multi-segment-slider-drag-area-width: 8px;
+  
+  /* 过渡效果 */
+  --wy-multi-segment-slider-transition: var(--wy-transition-fast);
+  
+  /* 阴影 */
+  --wy-multi-segment-slider-handle-shadow: var(--wy-shadow-sm);
+  
+  /* 背景颜色 */
+  --wy-multi-segment-slider-bg: var(--wy-bg-color-dark);
+}

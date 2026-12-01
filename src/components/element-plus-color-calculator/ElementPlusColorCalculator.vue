@@ -85,25 +85,25 @@ const copyValue = async (value: string, item?: ElementPlusColorVar) => {
 </script>
 
 <template>
-  <section class="wy-el-color-calculator">
-    <div class="wy-el-color-calculator__panel">
-      <aside class="wy-el-color-calculator__controls">
-        <p class="wy-el-color-calculator__eyebrow">
+  <section class="su-el-color-calculator">
+    <div class="su-el-color-calculator__panel">
+      <aside class="su-el-color-calculator__controls">
+        <p class="su-el-color-calculator__eyebrow">
           输入 Element Plus 的 primary 色值，即可得到与主题变量一致的 light / dark 色阶。
         </p>
 
-        <label class="wy-el-color-calculator__field">
-          <span class="wy-el-color-calculator__label">Primary</span>
-          <span class="wy-el-color-calculator__input-row">
+        <label class="su-el-color-calculator__field">
+          <span class="su-el-color-calculator__label">Primary</span>
+          <span class="su-el-color-calculator__input-row">
             <input
-              class="wy-el-color-calculator__picker"
+              class="su-el-color-calculator__picker"
               type="color"
               :value="colorPickerValue"
               aria-label="选择 primary 颜色"
               @input="updateColor(($event.target as HTMLInputElement).value)"
             >
             <input
-              class="wy-el-color-calculator__input"
+              class="su-el-color-calculator__input"
               :value="colorInput"
               spellcheck="false"
               placeholder="#409eff"
@@ -113,22 +113,22 @@ const copyValue = async (value: string, item?: ElementPlusColorVar) => {
           </span>
         </label>
 
-        <div class="wy-el-color-calculator__error" role="status">
+        <div class="su-el-color-calculator__error" role="status">
           {{ errorMessage }}
         </div>
 
-        <div class="wy-el-color-calculator__formula">
-          <span class="wy-el-color-calculator__formula-title">计算规则</span>
-          <pre class="wy-el-color-calculator__formula-code"><code>light-N = mix(#fff, primary, N * 10%)
+        <div class="su-el-color-calculator__formula">
+          <span class="su-el-color-calculator__formula-title">计算规则</span>
+          <pre class="su-el-color-calculator__formula-code"><code>light-N = mix(#fff, primary, N * 10%)
 dark-2  = mix(#000, primary, 20%)</code></pre>
         </div>
       </aside>
 
-      <div class="wy-el-color-calculator__results">
-        <div class="wy-el-color-calculator__toolbar">
-          <h2 class="wy-el-color-calculator__title">Element Plus 主题变量</h2>
+      <div class="su-el-color-calculator__results">
+        <div class="su-el-color-calculator__toolbar">
+          <h2 class="su-el-color-calculator__title">Element Plus 主题变量</h2>
           <button
-            class="wy-el-color-calculator__copy-all"
+            class="su-el-color-calculator__copy-all"
             type="button"
             :disabled="!colorVars.length"
             @click="copyValue(cssText)"
@@ -137,34 +137,34 @@ dark-2  = mix(#000, primary, 20%)</code></pre>
           </button>
         </div>
 
-        <div class="wy-el-color-calculator__grid">
+        <div class="su-el-color-calculator__grid">
           <button
             v-for="item in colorVars"
             :key="item.name"
-            class="wy-el-color-calculator__item"
+            class="su-el-color-calculator__item"
             type="button"
             :title="`复制 ${item.color}`"
             @click="copyValue(item.color, item)"
           >
-            <span class="wy-el-color-calculator__var">{{ item.name }}</span>
-            <span class="wy-el-color-calculator__color">
+            <span class="su-el-color-calculator__var">{{ item.name }}</span>
+            <span class="su-el-color-calculator__color">
               <span
-                class="wy-el-color-calculator__swatch"
+                class="su-el-color-calculator__swatch"
                 :style="{ backgroundColor: item.color }"
               />
               {{ item.color }}
             </span>
-            <span class="wy-el-color-calculator__item-formula">{{ item.formula }}</span>
+            <span class="su-el-color-calculator__item-formula">{{ item.formula }}</span>
           </button>
         </div>
 
-        <div class="wy-el-color-calculator__css" aria-label="生成的 CSS 变量">
+        <div class="su-el-color-calculator__css" aria-label="生成的 CSS 变量">
           <pre><code>{{ cssText }}</code></pre>
         </div>
       </div>
     </div>
 
-    <div v-if="copiedText" class="wy-el-color-calculator__toast" role="status">
+    <div v-if="copiedText" class="su-el-color-calculator__toast" role="status">
       已复制：{{ copiedText }}
     </div>
   </section>

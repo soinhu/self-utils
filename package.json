@@ -5,10 +5,10 @@
   "author": "",
   "license": "MIT",
   "type": "module",
-  "main": "dist/wy-ui.umd.js",
-  "module": "dist/wy-ui.es.js",
-  "unpkg": "dist/wy-ui.umd.js",
-  "jsdelivr": "dist/wy-ui.umd.js",
+  "main": "dist/self-utils.umd.js",
+  "module": "dist/self-utils.es.js",
+  "unpkg": "dist/self-utils.umd.js",
+  "jsdelivr": "dist/self-utils.umd.js",
   "types": "dist/types/index.d.ts",
   "files": [
     "dist",
@@ -17,8 +17,8 @@
   "exports": {
     ".": {
       "types": "./dist/types/index.d.ts",
-      "import": "./dist/wy-ui.es.js",
-      "require": "./dist/wy-ui.umd.js"
+      "import": "./dist/self-utils.es.js",
+      "require": "./dist/self-utils.umd.js"
     },
     "./style.css": {
       "import": "./dist/style.css"

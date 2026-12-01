@@ -134,7 +134,7 @@ const isDragging = computed(() => draggingIndex.value !== null)
 <template>
   <div
     ref="containerRef"
-    class="wy-multi-segment-slider"
+    class="su-multi-segment-slider"
     :style="{ height: `${height}px`, borderRadius: `${height / 2}px` }"
     :class="{ 'is-dragging': isDragging }"
   >

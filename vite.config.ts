@@ -40,8 +40,8 @@ export default defineConfig(({ command, mode }) => {
       outDir: 'dist',
       lib: {
         entry: resolve(__dirname, 'src/components/index.ts'),
-        name: 'WyUI',
-        fileName: (format) => `wy-ui.${format}.js`,
+        name: 'SelfUtils',
+        fileName: (format) => `self-utils.${format}.js`,
         formats: ['es', 'umd'],
       },
       rollupOptions: {

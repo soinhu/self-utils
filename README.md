@@ -1,13 +1,13 @@
-# Base Components - Vue 3 基础组件库
+# Self Utils - Vue 3 基础组件库
 
 ## 安装
 
 ```bash
-npm install base-components
+npm install self-utils
 # or
-yarn add base-components
+yarn add self-utils
 # or
-pnpm add base-components
+pnpm add self-utils
 ```
 
 ## 使用
@@ -16,12 +16,12 @@ pnpm add base-components
 
 ```ts
 import { createApp } from 'vue'
-import BaseComponents from 'base-components'
-import 'base-components/style.css'
+import SelfUtils from 'self-utils'
+import 'self-utils/style.css'
 import App from './App.vue'
 
 const app = createApp(App)
-app.use(BaseComponents)
+app.use(SelfUtils)
 app.mount('#app')
 ```
 
@@ -33,8 +33,8 @@ app.mount('#app')
 </template>
 
 <script setup lang="ts">
-import { MultiSegmentSlider } from 'base-components'
-import 'base-components/style.css'
+import { MultiSegmentSlider } from 'self-utils'
+import 'self-utils/style.css'
 
 const segments = [
   { label: '平台', color: '#ffb800', percentage: 80 },
@@ -52,8 +52,8 @@ const segments = [
 <head>
   <meta charset="UTF-8">
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-  <script src="https://unpkg.com/base-components/dist/base-components.umd.js"></script>
-  <link rel="stylesheet" href="https://unpkg.com/base-components/dist/style.css">
+  <script src="https://unpkg.com/self-utils/dist/self-utils.umd.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/self-utils/dist/style.css">
 </head>
 <body>
   <div id="app">
@@ -70,7 +70,7 @@ const segments = [
         ]
         return { segments }
       },
-    }).use(BaseComponents).mount('#app')
+    }).use(SelfUtils).mount('#app')
   </script>
 </body>
 </html>

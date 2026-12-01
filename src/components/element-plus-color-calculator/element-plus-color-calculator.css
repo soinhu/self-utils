@@ -1,21 +1,21 @@
-.wy-el-color-calculator {
+.su-el-color-calculator {
   color: #1f2937;
   width: 100%;
 }
 
-.wy-el-color-calculator * {
+.su-el-color-calculator * {
   box-sizing: border-box;
 }
 
-.wy-el-color-calculator__panel {
+.su-el-color-calculator__panel {
   display: grid;
   grid-template-columns: minmax(260px, 360px) 1fr;
   gap: 24px;
   align-items: start;
 }
 
-.wy-el-color-calculator__controls,
-.wy-el-color-calculator__results {
+.su-el-color-calculator__controls,
+.su-el-color-calculator__results {
   background: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
@@ -23,33 +23,33 @@
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 }
 
-.wy-el-color-calculator__eyebrow {
+.su-el-color-calculator__eyebrow {
   color: #64748b;
   font-size: 13px;
   line-height: 1.6;
   margin: 0 0 18px;
 }
 
-.wy-el-color-calculator__field {
+.su-el-color-calculator__field {
   display: grid;
   gap: 8px;
   margin-bottom: 16px;
 }
 
-.wy-el-color-calculator__label {
+.su-el-color-calculator__label {
   color: #334155;
   font-size: 13px;
   font-weight: 600;
 }
 
-.wy-el-color-calculator__input-row {
+.su-el-color-calculator__input-row {
   display: grid;
   grid-template-columns: 48px 1fr;
   gap: 10px;
   align-items: center;
 }
 
-.wy-el-color-calculator__picker {
+.su-el-color-calculator__picker {
   width: 48px;
   height: 42px;
   padding: 3px;
@@ -59,7 +59,7 @@
   cursor: pointer;
 }
 
-.wy-el-color-calculator__input {
+.su-el-color-calculator__input {
   width: 100%;
   height: 42px;
   padding: 0 12px;
@@ -71,20 +71,20 @@
   outline: none;
 }
 
-.wy-el-color-calculator__input:focus,
-.wy-el-color-calculator__picker:focus {
+.su-el-color-calculator__input:focus,
+.su-el-color-calculator__picker:focus {
   border-color: #409eff;
   box-shadow: 0 0 0 3px rgba(64, 158, 255, 0.14);
 }
 
-.wy-el-color-calculator__error {
+.su-el-color-calculator__error {
   min-height: 20px;
   color: #dc2626;
   font-size: 13px;
   line-height: 1.5;
 }
 
-.wy-el-color-calculator__formula {
+.su-el-color-calculator__formula {
   display: grid;
   gap: 10px;
   padding: 14px;
@@ -93,13 +93,13 @@
   border-radius: 8px;
 }
 
-.wy-el-color-calculator__formula-title {
+.su-el-color-calculator__formula-title {
   color: #334155;
   font-size: 13px;
   font-weight: 700;
 }
 
-.wy-el-color-calculator__formula-code {
+.su-el-color-calculator__formula-code {
   display: grid;
   gap: 7px;
   margin: 0;
@@ -109,7 +109,7 @@
   line-height: 1.65;
 }
 
-.wy-el-color-calculator__toolbar {
+.su-el-color-calculator__toolbar {
   display: flex;
   justify-content: space-between;
   gap: 12px;
@@ -117,14 +117,14 @@
   margin-bottom: 16px;
 }
 
-.wy-el-color-calculator__title {
+.su-el-color-calculator__title {
   margin: 0;
   color: #0f172a;
   font-size: 18px;
   line-height: 1.3;
 }
 
-.wy-el-color-calculator__copy-all {
+.su-el-color-calculator__copy-all {
   height: 36px;
   padding: 0 14px;
   color: #ffffff;
@@ -134,16 +134,16 @@
   cursor: pointer;
 }
 
-.wy-el-color-calculator__copy-all:hover {
+.su-el-color-calculator__copy-all:hover {
   background: #1e293b;
 }
 
-.wy-el-color-calculator__grid {
+.su-el-color-calculator__grid {
   display: grid;
   gap: 10px;
 }
 
-.wy-el-color-calculator__item {
+.su-el-color-calculator__item {
   display: grid;
   grid-template-columns: minmax(210px, 1fr) 148px minmax(170px, 220px);
   gap: 12px;
@@ -159,24 +159,24 @@
   cursor: pointer;
 }
 
-.wy-el-color-calculator__item:hover {
+.su-el-color-calculator__item:hover {
   border-color: #bfdbfe;
   background: #f1f7ff;
 }
 
-.wy-el-color-calculator__item:focus-visible {
+.su-el-color-calculator__item:focus-visible {
   outline: 3px solid rgba(64, 158, 255, 0.22);
   outline-offset: 2px;
 }
 
-.wy-el-color-calculator__var {
+.su-el-color-calculator__var {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 13px;
   line-height: 1.4;
   word-break: break-all;
 }
 
-.wy-el-color-calculator__color {
+.su-el-color-calculator__color {
   display: inline-flex;
   gap: 9px;
   align-items: center;
@@ -185,7 +185,7 @@
   font-size: 13px;
 }
 
-.wy-el-color-calculator__swatch {
+.su-el-color-calculator__swatch {
   width: 34px;
   height: 34px;
   flex: 0 0 auto;
@@ -194,14 +194,14 @@
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
 }
 
-.wy-el-color-calculator__item-formula {
+.su-el-color-calculator__item-formula {
   color: #64748b;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 12px;
   line-height: 1.45;
 }
 
-.wy-el-color-calculator__css {
+.su-el-color-calculator__css {
   position: relative;
   margin-top: 16px;
   padding: 16px;
@@ -212,14 +212,14 @@
   overflow-x: auto;
 }
 
-.wy-el-color-calculator__css pre {
+.su-el-color-calculator__css pre {
   margin: 0;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 13px;
   line-height: 1.7;
 }
 
-.wy-el-color-calculator__toast {
+.su-el-color-calculator__toast {
   position: fixed;
   right: 24px;
   bottom: 24px;
@@ -232,15 +232,15 @@
 }
 
 @media (max-width: 860px) {
-  .wy-el-color-calculator__panel {
+  .su-el-color-calculator__panel {
     grid-template-columns: 1fr;
   }
 
-  .wy-el-color-calculator__item {
+  .su-el-color-calculator__item {
     grid-template-columns: 1fr;
   }
 
-  .wy-el-color-calculator__toolbar {
+  .su-el-color-calculator__toolbar {
     align-items: flex-start;
     flex-direction: column;
   }

@@ -24,14 +24,14 @@ const groups: DemoGroup[] = [
         path: '/element-plus-color',
         title: 'Color 色彩',
         description: '计算 Element Plus 的 primary 及 light / dark 色阶',
-        pageTitle: 'Color 色彩 - WY UI',
+        pageTitle: 'Color 色彩 - Self Utils',
         component: ElementPlusColorCalculatorDemo,
       },
       {
         path: '/multi-segment-slider',
         title: 'Slider 多段滑块',
         description: '展示并拖拽调整多段颜色比例',
-        pageTitle: 'Slider 多段滑块 - WY UI',
+        pageTitle: 'Slider 多段滑块 - Self Utils',
         component: MultiSegmentSliderDemo,
       },
     ],
@@ -86,7 +86,7 @@ onBeforeUnmount(() => {
   <div class="docs-shell">
     <aside class="docs-shell__sidebar">
       <div class="docs-shell__brand">
-        <div class="docs-shell__brand-badge">WY UI</div>
+        <div class="docs-shell__brand-badge">Self Utils</div>
         <h1>组件演示</h1>
         <p>左侧选组件，右侧实时看 demo。</p>
       </div>
